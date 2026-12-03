@@ -1,4 +1,6 @@
+import { CORRECAO_POR_HABILIDADE } from '../conteudo/historias'
 import { Figura } from '../figuras/Figura'
+import { Quadrinho } from '../historias/Quadrinho'
 import type { Letra, Questao } from '../tipos'
 import { Mascote } from './Mascote'
 import { Progresso, type EstadoPasso } from './Progresso'
@@ -21,6 +23,7 @@ export function Correcao({ questao, escolha, xp, titulo, passos, indice, ultima,
   const acertou = escolha === questao.gabarito
   const dela = questao.alternativas.find((a) => a.letra === escolha)!
   const certa = questao.alternativas.find((a) => a.letra === questao.gabarito)!
+  const tira = acertou ? undefined : CORRECAO_POR_HABILIDADE.get(questao.habilidade)
 
   return (
     <div className="tela correcao">
@@ -64,6 +67,7 @@ export function Correcao({ questao, escolha, xp, titulo, passos, indice, ultima,
               </span>
             </div>
           </div>
+          {tira && <Quadrinho historia={tira} compacta />}
           <div className="rodape-questao">
             <span />
             <button type="button" className="botao-azul" onClick={onProxima}>

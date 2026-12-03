@@ -1,6 +1,9 @@
 import { useState } from 'react'
 import type { Pilula } from '../conteudo/pilulas'
+import { ABERTURA_POR_HABILIDADE } from '../conteudo/historias'
 import { Figura } from '../figuras/Figura'
+import { Quadrinho } from '../historias/Quadrinho'
+import { RelogioAnimado } from '../historias/RelogioAnimado'
 import { NOMES_TRILHA } from '../tipos'
 import { Mascote } from './Mascote'
 
@@ -25,6 +28,7 @@ export function PilulaTela({ pilula: p, aprendida, questoesDisponiveis, onPratic
   const [passos, setPassos] = useState(0)
   const todos = passos >= p.exemplo.passos.length
   const n = Math.min(3, questoesDisponiveis)
+  const historia = ABERTURA_POR_HABILIDADE.get(p.habilidade)
   return (
     <div className="tela pilula">
       <header className="topo-sessao">
@@ -45,6 +49,8 @@ export function PilulaTela({ pilula: p, aprendida, questoesDisponiveis, onPratic
         </button>
       </header>
 
+      {historia && <Quadrinho historia={historia} />}
+
       <div className="corpo-pilula">
         <section className="cartao explicacao-pilula">
           <div className="explicacao-topo">
@@ -62,10 +68,16 @@ export function PilulaTela({ pilula: p, aprendida, questoesDisponiveis, onPratic
         <section className="cartao exemplo-pilula">
           <h2>Exemplo resolvido</h2>
           <p className="pergunta-exemplo">{p.exemplo.pergunta}</p>
-          {p.exemplo.figura && (
+          {p.animacao ? (
             <div className="area-figura">
-              <Figura figura={p.exemplo.figura} />
+              <RelogioAnimado de={p.animacao.de} ate={p.animacao.ate} />
             </div>
+          ) : (
+            p.exemplo.figura && (
+              <div className="area-figura">
+                <Figura figura={p.exemplo.figura} />
+              </div>
+            )
           )}
           <ol className="passos">
             {p.exemplo.passos.slice(0, passos).map((s) => (

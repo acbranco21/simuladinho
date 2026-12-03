@@ -407,3 +407,31 @@ button:disabled { cursor: default; }
   .linha-escolhas { grid-template-columns: 1fr; }
 }
 .pista-pv { border-left: 5px solid var(--laranja); font-size: 18px; }
+
+/* ---------- Histórias em quadrinhos (protótipo "aprender com histórias") ---------- */
+.quadrinho { display: grid; gap: 10px; margin-bottom: 14px; }
+.quadrinho-topo { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.quadrinho-topo h2 { margin: 0; font-size: 22px; }
+.tira { display: grid; gap: 10px; }
+.quadrinho.compacta .quadrinho-topo h2 { font-size: 18px; }
+.quadro { margin: 0; display: grid; gap: 4px; min-width: 0; }
+.legenda-quadro { font-size: 14px; font-weight: 700; color: var(--texto-2, #4a5170); background: #fff7df; border: 2px solid #1b2340; border-bottom: 0; border-radius: 8px 8px 0 0; padding: 2px 8px; justify-self: start; }
+.quadro-caixa { display: flex; flex-direction: column; height: 100%; border: 3px solid #1b2340; border-radius: 6px; overflow: hidden; background: #fff; }
+.tira { align-items: stretch; }
+.quadro { grid-template-rows: auto 1fr; }
+.baloes { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; gap: 12px; padding: 8px 8px 12px; background: #fffdf6; border-bottom: 2px solid #1b2340; }
+.quadro-palco { position: relative; aspect-ratio: 4 / 3; }
+.quadro-palco > svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.balao { position: relative; margin: 0; padding: 6px 10px; background: #fff; border: 2px solid #1b2340; border-radius: 14px;
+  font-size: clamp(13px, 1.2vw, 16px); line-height: 1.25; font-weight: 700; color: #1b2340; }
+.balao::after { content: ''; position: absolute; bottom: -8px; left: calc(var(--cauda, 50%) - 7px); width: 12px; height: 12px; background: inherit; border-right: 2px solid #1b2340; border-bottom: 2px solid #1b2340; transform: rotate(45deg); }
+.balao.pensa { border-style: dashed; border-radius: 22px; font-style: italic; }
+.balao.pensa::after { border: 2px dashed #1b2340; border-radius: 50%; width: 9px; height: 9px; transform: none; bottom: -13px; }
+.balao.quem-coruja { background: #eef4ff; }
+.cena-questao { max-width: 420px; margin: 4px 0 8px; }
+.relogio-animado { display: grid; justify-items: center; gap: 8px; }
+.relogio-legenda { margin: 0; text-align: center; min-height: 2.6em; max-width: 34ch; }
+.conta-5 { animation: aparece 0.35s ease-out both; }
+@keyframes aparece { from { opacity: 0; transform: scale(0.6); transform-origin: center; transform-box: fill-box; } }
+@media (prefers-reduced-motion: reduce) { .conta-5 { animation: none; } }
+@media (max-width: 900px) { .tira { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }

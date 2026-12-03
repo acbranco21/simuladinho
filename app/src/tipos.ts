@@ -42,6 +42,8 @@ export interface Questao {
   formato: string
   positivo_unidade?: string | null
   texto_apoio?: string | null
+  /** Quadro de história mostrado antes do enunciado (ver conteudo/historias.ts, CENAS). */
+  cena?: string | null
   enunciado: string
   figura?: Figura | null
   alternativas: Alternativa[]

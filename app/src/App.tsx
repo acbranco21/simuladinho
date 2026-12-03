@@ -209,9 +209,10 @@ export default function App() {
   const questoesDaPilula = async (habilidade: string) => {
     const excluir = await idsBloqueados()
     const sorteio = criarSorteio()
+    // Questões-história primeiro, na ordem da história; o resto sorteado.
     return BANCO.filter((q) => q.habilidade === habilidade && !excluir.has(q.id))
-      .map((q) => ({ q, r: sorteio() }))
-      .sort((a, b) => a.r - b.r)
+      .map((q) => ({ q, r: q.cena ? -1 : sorteio() }))
+      .sort((a, b) => a.r - b.r || a.q.id.localeCompare(b.q.id))
       .slice(0, 3)
       .map((x) => x.q)
   }

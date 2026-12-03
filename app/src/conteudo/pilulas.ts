@@ -11,6 +11,8 @@ export interface Pilula {
   regras: string[]
   exemplo: { pergunta: string; figura?: Figura; passos: string[]; resposta: string }
   dica: string
+  /** Protótipo "aprender com histórias": a figura do exemplo vira animação. */
+  animacao?: { tipo: 'relogio'; de: { hora: number; minuto: number }; ate: { hora: number; minuto: number } }
 }
 
 export const PILULAS: Pilula[] = [
@@ -307,6 +309,7 @@ export const PILULAS: Pilula[] = [
       resposta: '8 horas e 15 minutos',
     },
     dica: 'Conte de 5 em 5 a partir do 12 até o ponteiro grande.',
+    animacao: { tipo: 'relogio', de: { hora: 8, minuto: 0 }, ate: { hora: 8, minuto: 15 } },
   },
   // ------------------------------------------------------------ LÓGICA
   {

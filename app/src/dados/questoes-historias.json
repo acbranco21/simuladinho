@@ -1,0 +1,217 @@
+[
+ {
+  "trilha": "matematica",
+  "bloco": "mat-grandezas",
+  "habilidade": "Horas em relógio analógico e digital",
+  "nivel": "base",
+  "serie": 3,
+  "colecao": "base",
+  "formato": "multipla_escolha",
+  "positivo_unidade": null,
+  "texto_apoio": null,
+  "pilula_id": "pilula-horas",
+  "revisao": {
+   "status": "escrita_manual",
+   "checagens_codigo": [
+    "5 alternativas distintas",
+    "1 única correta",
+    "resposta conferida por teste (historias.test.ts)"
+   ]
+  },
+  "id": "hist-hora-0001",
+  "cena": "museu-chegada",
+  "dificuldade": 2,
+  "pontos": 3,
+  "enunciado": "Que horas o relógio da entrada do museu está marcando?",
+  "figura": {
+   "tipo": "relogio",
+   "parametros": {
+    "hora": 8,
+    "minuto": 45
+   }
+  },
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "9 horas e 45 minutos",
+    "erro_tipico": "Leu o número seguinte ao ponteiro pequeno"
+   },
+   {
+    "letra": "B",
+    "texto": "8 horas e 45 minutos",
+    "erro_tipico": null
+   },
+   {
+    "letra": "C",
+    "texto": "8 horas e 9 minutos",
+    "erro_tipico": "Leu o número do ponteiro grande como minutos, sem contar de 5 em 5"
+   },
+   {
+    "letra": "D",
+    "texto": "8 horas e 40 minutos",
+    "erro_tipico": "Errou a contagem de 5 em 5"
+   },
+   {
+    "letra": "E",
+    "texto": "9 horas e 40 minutos",
+    "erro_tipico": "Trocou o ponteiro das horas com o dos minutos"
+   }
+  ],
+  "gabarito": "B",
+  "explicacao": "O ponteiro pequeno passou do 8, mas ainda não chegou ao 9: são 8 horas. O ponteiro grande está no 9: 9 × 5 = 45 minutos.",
+  "dica": "Quando o ponteiro pequeno está entre dois números, vale o número menor."
+ },
+ {
+  "trilha": "matematica",
+  "bloco": "mat-grandezas",
+  "habilidade": "Horas em relógio analógico e digital",
+  "nivel": "base",
+  "serie": 3,
+  "colecao": "base",
+  "formato": "multipla_escolha",
+  "positivo_unidade": null,
+  "texto_apoio": null,
+  "pilula_id": "pilula-horas",
+  "revisao": {
+   "status": "escrita_manual",
+   "checagens_codigo": [
+    "5 alternativas distintas",
+    "1 única correta",
+    "resposta conferida por teste (historias.test.ts)"
+   ]
+  },
+  "id": "hist-hora-0002",
+  "cena": "museu-lanche",
+  "dificuldade": 3,
+  "pontos": 4,
+  "enunciado": "Qual relógio mostra a hora do lanche, 10 horas e 30 minutos?",
+  "figura": null,
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "6 horas e 50 minutos",
+    "erro_tipico": "Trocou o ponteiro das horas com o dos minutos",
+    "figura": {
+     "tipo": "relogio",
+     "parametros": {
+      "hora": 6,
+      "minuto": 50
+     }
+    }
+   },
+   {
+    "letra": "B",
+    "texto": "10 horas em ponto",
+    "erro_tipico": "Esqueceu os minutos",
+    "figura": {
+     "tipo": "relogio",
+     "parametros": {
+      "hora": 10,
+      "minuto": 0
+     }
+    }
+   },
+   {
+    "letra": "C",
+    "texto": "11 horas e 30 minutos",
+    "erro_tipico": "Leu o número seguinte ao ponteiro pequeno",
+    "figura": {
+     "tipo": "relogio",
+     "parametros": {
+      "hora": 11,
+      "minuto": 30
+     }
+    }
+   },
+   {
+    "letra": "D",
+    "texto": "10 horas e 30 minutos",
+    "erro_tipico": null,
+    "figura": {
+     "tipo": "relogio",
+     "parametros": {
+      "hora": 10,
+      "minuto": 30
+     }
+    }
+   },
+   {
+    "letra": "E",
+    "texto": "9 horas e 30 minutos",
+    "erro_tipico": "Leu o número anterior ao ponteiro pequeno",
+    "figura": {
+     "tipo": "relogio",
+     "parametros": {
+      "hora": 9,
+      "minuto": 30
+     }
+    }
+   }
+  ],
+  "gabarito": "D",
+  "explicacao": "Às 10 e meia, o ponteiro grande aponta para o 6 (6 × 5 = 30 minutos) e o pequeno fica no meio, entre o 10 e o 11.",
+  "dica": "30 minutos é meia hora: o ponteiro grande fica no 6."
+ },
+ {
+  "trilha": "matematica",
+  "bloco": "mat-grandezas",
+  "habilidade": "Horas em relógio analógico e digital",
+  "nivel": "base",
+  "serie": 3,
+  "colecao": "base",
+  "formato": "multipla_escolha",
+  "positivo_unidade": null,
+  "texto_apoio": null,
+  "pilula_id": "pilula-horas",
+  "revisao": {
+   "status": "escrita_manual",
+   "checagens_codigo": [
+    "5 alternativas distintas",
+    "1 única correta",
+    "resposta conferida por teste (historias.test.ts)"
+   ]
+  },
+  "id": "hist-hora-0003",
+  "cena": "museu-volta",
+  "dificuldade": 3,
+  "pontos": 4,
+  "enunciado": "O ônibus sai às 11 horas e a viagem dura 30 minutos. A que horas a turma chega à escola?",
+  "figura": {
+   "tipo": "relogio",
+   "parametros": {
+    "hora": 11,
+    "minuto": 0
+   }
+  },
+  "alternativas": [
+   {
+    "letra": "A",
+    "texto": "11 horas e 30 minutos",
+    "erro_tipico": null
+   },
+   {
+    "letra": "B",
+    "texto": "11 horas e 3 minutos",
+    "erro_tipico": "Confundiu 30 minutos com 3"
+   },
+   {
+    "letra": "C",
+    "texto": "12 horas e 30 minutos",
+    "erro_tipico": "Somou uma hora a mais"
+   },
+   {
+    "letra": "D",
+    "texto": "11 horas em ponto",
+    "erro_tipico": "Esqueceu de somar o tempo da viagem"
+   },
+   {
+    "letra": "E",
+    "texto": "10 horas e 30 minutos",
+    "erro_tipico": "Tirou o tempo da viagem em vez de somar"
+   }
+  ],
+  "gabarito": "A",
+  "explicacao": "Saída às 11 horas em ponto. Mais 30 minutos de viagem: 11 horas e 30 minutos.",
+  "dica": "Comece na hora da saída e ande com o ponteiro grande até o 6."
+ }
+]

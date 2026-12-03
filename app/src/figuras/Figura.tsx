@@ -21,7 +21,7 @@ export function Forma({ forma, tamanho = 56 }: { forma: FormaNome; tamanho?: num
   )
 }
 
-function Relogio({ hora, minuto }: { hora: number; minuto: number }) {
+function Relogio({ hora, minuto, tamanho = 180 }: { hora: number; minuto: number; tamanho?: number }) {
   const angMin = (minuto / 60) * 360
   const angHora = ((hora % 12) / 12) * 360 + (minuto / 60) * 30
   const ponta = (ang: number, r: number) => {
@@ -31,7 +31,7 @@ function Relogio({ hora, minuto }: { hora: number; minuto: number }) {
   const m = ponta(angMin, 70)
   const h = ponta(angHora, 45)
   return (
-    <svg width="180" height="180" viewBox="0 0 200 200" role="img" aria-label="Relógio de ponteiros">
+    <svg width={tamanho} height={tamanho} viewBox="0 0 200 200" role="img" aria-label="Relógio de ponteiros">
       <circle cx="100" cy="100" r="92" fill="#FFFFFF" stroke="#1B2340" strokeWidth="6" />
       {Array.from({ length: 12 }, (_, i) => {
         const p = ponta(i * 30, 74)
@@ -52,7 +52,7 @@ function Relogio({ hora, minuto }: { hora: number; minuto: number }) {
 export function Figura({ figura, tamanho }: { figura: FiguraTipo; tamanho?: number }) {
   const p = figura.parametros
   if (figura.tipo === 'forma') return <Forma forma={p.forma as FormaNome} tamanho={tamanho} />
-  if (figura.tipo === 'relogio') return <Relogio hora={Number(p.hora)} minuto={Number(p.minuto)} />
+  if (figura.tipo === 'relogio') return <Relogio hora={Number(p.hora)} minuto={Number(p.minuto)} tamanho={tamanho && tamanho < 100 ? tamanho * 2 : undefined} />
   if (figura.tipo === 'sequencia_formas') {
     const itens = p.itens as FormaNome[]
     return (

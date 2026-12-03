@@ -1,5 +1,7 @@
 import { useState } from 'react'
+import { CENAS } from '../conteudo/historias'
 import { Figura } from '../figuras/Figura'
+import { QuadroDesenho } from '../historias/Quadrinho'
 import type { Letra, Questao } from '../tipos'
 import { NOMES_TRILHA } from '../tipos'
 import { Progresso, type EstadoPasso } from './Progresso'
@@ -17,7 +19,8 @@ interface Props {
 
 function ouvir(q: Questao) {
   if (!('speechSynthesis' in window)) return
-  const texto = [q.texto_apoio, q.enunciado, ...q.alternativas.map((a) => `${a.letra}: ${a.texto}`)].filter(Boolean).join('. ')
+  const cena = q.cena ? CENAS[q.cena] : undefined
+  const texto = [...(cena ? [cena.legenda, ...cena.baloes.map((b) => b.texto)] : []), q.texto_apoio, q.enunciado, ...q.alternativas.map((a) => `${a.letra}: ${a.texto}`)].filter(Boolean).join('. ')
   const fala = new SpeechSynthesisUtterance(texto)
   fala.lang = 'pt-BR'
   fala.rate = 0.9
@@ -52,6 +55,11 @@ export function QuestaoTela({ questao, titulo, passos, indice, onConfirmar, onSa
             <span className="etiqueta azul">{NOMES_TRILHA[questao.trilha]}</span>
             <span className="etiqueta cinza">Nível {questao.dificuldade} de 5</span>
           </div>
+          {questao.cena && CENAS[questao.cena] && (
+            <div className="cena-questao">
+              <QuadroDesenho quadro={CENAS[questao.cena]} />
+            </div>
+          )}
           {questao.texto_apoio && <p className="texto-apoio">{questao.texto_apoio}</p>}
           <h1>{questao.enunciado}</h1>
           {questao.figura && (
