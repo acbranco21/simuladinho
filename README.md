@@ -1,6 +1,8 @@
 # Simuladinho
 
-Aplicativo de treino gamificado para provas de bolsa de colégios de alto padrão, feito para uma aluna do 3º ano do Ensino Fundamental (material Positivo), usado em tablet Android, com painel de administrador para o pai.
+Aplicativo que ajuda a criança a fixar o que está aprendendo na escola, com histórias em quadrinhos, animações e simulados das provas da própria escola. Feito para uma aluna do 3º ano do Ensino Fundamental, usado em tablet Android, com painel de administrador para o pai.
+
+A proposta mudou em 02/12/2026: deixou de ser preparação para provas de bolsa. Ver `docs/proposta.md`.
 
 ## Status
 
@@ -11,13 +13,14 @@ Aplicativo de treino gamificado para provas de bolsa de colégios de alto padrã
 | 3. Banco inicial de questões gerado por IA | Lote 1 pronto: 151 questões revisadas às cegas (ver `ia/LOTES.md`) |
 | 4. Desenvolvimento do app (aluna + administrador) | v0.6: treino, simulado oficial da série seguinte, treino livre do 3º ao 9º ano, três coleções próprias, estudar, evolução, Projeto de Vida, painel e dois visuais (ver `app/README.md`) |
 | 5. Teste com ela por 2–3 semanas | Em andamento (instalado no tablet em 10/11/2026) |
+| 6. Nova proposta: aprender com histórias | Protótipo v0.7 numa habilidade (ler as horas): quadrinhos, animação e questões-história (ver `docs/proposta.md`) |
 
 ## Estrutura de pastas
 
 ```
 simuladinho/
 ├── README.md                  ← este arquivo
-├── docs/                      ← avaliação pedagógica, requisitos do MVP, decisões técnicas
+├── docs/                      ← proposta, avaliação pedagógica, requisitos do MVP, decisões técnicas
 ├── design/
 │   └── telas/                 ← fontes das 6 telas (.dc.html) + layout do canvas
 ├── conteudo/
@@ -42,4 +45,4 @@ simuladinho/
 
 ## Próximo passo
 
-Produção de texto (redação) com correção pelo painel e mais questões do 6º ao 9º ano. Antes de publicar ou vender: checar LGPD e ECA Digital e testar com a aluna.
+Testar o protótipo das histórias com a aluna por 1–2 semanas (roteiro em `docs/proposta.md`). Se der certo: uma história por habilidade do 3º ano e a escolha "o que a turma está estudando" no painel. Antes de publicar ou vender: checar LGPD e ECA Digital.

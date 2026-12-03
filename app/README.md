@@ -4,6 +4,16 @@ App web instalável (PWA) em React + TypeScript + Vite. Funciona sem internet e 
 
 Publicado em **https://acbranco21.github.io/simuladinho/**.
 
+## Protótipo v0.7: aprender com histórias (02/12/2026)
+
+Só na habilidade "Horas em relógio analógico e digital" (3º ano), para testar a nova proposta (`../docs/proposta.md`):
+
+- **Pílula com história:** abre com os quadrinhos "A excursão ao museu" (4 quadros, botão "Ouvir a história").
+- **Animação no exemplo resolvido:** os ponteiros andam e os minutos são contados de 5 em 5; "Ver de novo". Com "menos movimento" no aparelho, mostra direto o resultado.
+- **3 questões-história** (`src/dados/questoes-historias.json`, campo `cena`): mostram um quadro antes do enunciado e são as primeiras na prática da pílula; também entram no treino do 3º ano.
+- **Quadrinho de correção:** ao errar uma questão de horas, aparece "O Téo também confundiu".
+- Histórias são dados (`src/conteudo/historias.ts`) desenhados em código (`src/historias/`). Para criar outra: escreva os quadros, ligue pela `habilidade` e, se quiser, uma `cena` nas questões.
+
 ## O que já funciona (versão 0.6.1)
 
 - **Início**: missão do dia, caça aos erros, XP/nível, sequência de dias, acerto por trilha.

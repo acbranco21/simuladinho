@@ -2,6 +2,7 @@
 
 | Arquivo | Conteúdo |
 | --- | --- |
+| `proposta.md` | A proposta atual (02/12/2026): aprender com histórias, acompanhando a escola; protótipo e como avaliá-lo |
 | `requisitos-mvp.md` | O que a primeira versão precisa fazer, consolidado das decisões já tomadas |
 | `decisoes-tecnicas.md` | Stack proposta e decisões em aberto |
 | `avaliacao-pedagogica.md` | (adicionar) exportação em Markdown do documento completo |

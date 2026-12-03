@@ -2,10 +2,12 @@
 
 Consolidado das decisões de 10/11/2026. Fonte completa: avaliação pedagógica (link em `docs/README.md`).
 
+> **Atualização de 02/12/2026:** o foco deixou de ser a prova de bolsa e passou a ser apoiar o que a escola ensina, com histórias em quadrinhos e animações. O que está abaixo continua valendo como base do app; o rumo novo está em `proposta.md`.
+
 ## Contexto
 
 - Usuária única: a filha (9 anos, 3º ano), treino contínuo, independente de edital aberto.
-- Alvo: qualquer colégio de alto padrão (sem edital específico).
+- Alvo: ~~qualquer colégio de alto padrão (sem edital específico)~~ desde 02/12/2026, o conteúdo que a escola dela está ensinando (ver `proposta.md`).
 - Material escolar atual: Sistema Positivo.
 - Dispositivo: tablet Android, uso em paisagem, **sem caneta** (só toque).
 - Questões: geradas, revisadas e dosadas por IA; pai revisa por amostragem (opcional).
